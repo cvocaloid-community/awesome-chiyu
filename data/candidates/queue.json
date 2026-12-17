@@ -1,4 +1,115 @@
 {
   "version": 1,
-  "entries": []
+  "entries": [
+    {
+      "id": 425279639,
+      "full_name": "JingyuNankin/StatisticsOfChineseVirtualSingers",
+      "desc": "Statistics of Chinese Virtual Singers，中文虚拟歌手调查。主要用于发布中文虚拟歌手领域有关数据。",
+      "stars": 6,
+      "language": null,
+      "pushed_at": "2022-04-19T12:41:04Z",
+      "archived": false,
+      "fork": false,
+      "score": 64,
+      "signals": [
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "description:weak",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 66566853,
+      "full_name": "HevLfreis/Chat2x",
+      "desc": "Drrr like chatroom with anime characters",
+      "stars": 12,
+      "language": "JavaScript",
+      "pushed_at": "2017-01-22T08:20:57Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 1319980291,
+      "full_name": "LonakoBc/luo-yi-ba",
+      "desc": "",
+      "stars": 6,
+      "language": "JavaScript",
+      "pushed_at": "2026-10-22T09:32:29Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    },
+    {
+      "id": 281150380,
+      "full_name": "MeetWq/vocal-album-list",
+      "desc": "",
+      "stars": 5,
+      "language": null,
+      "pushed_at": "2023-03-07T04:13:28Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "issue": null
+    }
+  ]
 }

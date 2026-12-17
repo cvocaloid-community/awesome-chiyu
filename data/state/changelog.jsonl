@@ -1,1 +1,46 @@
 {"at":"2026-12-17T09:53:30Z","action":"radar-scan","scanned":0,"queued":0,"excluded":0,"skipped":0,"watermark":"2026-12-17"}
+{"at":"2026-12-17T12:46:05Z","action":"exclude","repo":"kufu/kiji","id":33459952,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:07Z","action":"exclude","repo":"teamhimeh/simutrans_world_monitor","id":350701565,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:12Z","action":"exclude","repo":"lkaihua/CharacterConnectionsOfSanGuo","id":18829118,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:18Z","action":"exclude","repo":"google/horenso","id":52301464,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"matchaism/train-sugoroku","id":527148351,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"IceTiki/ruoli-sign-optimization","id":391535360,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"ouvill/2024_noto_support","id":738871745,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"hurui200320/GetNipponcolors","id":137898476,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"AKABANEDAI-FES/akabanedai-fes-2023","id":695406553,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"wingkwong/hk-atm-locator","id":173430423,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"noaione/shosetsu-extensions","id":493258798,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyudemao/chiyu","id":82078486,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"byeolha1015/Chiyu","id":927390845,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"1054287778/Chiyu","id":226904973,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"yuxuanji9527/chiyu","id":230439663,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyu-Charon/chiyu","id":221591034,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyuer1/chiyu","id":493242078,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"praamudia007/chiyu","id":1305432558,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chuyu1314/chiyu","id":648282741,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"zhangxianxian299/chiyu","id":215718649,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"san-caitian/chiyu","id":663814468,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"654356282/chiyu","id":202156582,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"gogoleolion-lang/Chiyu","id":1472695946,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyu-chen1117/chiyu","id":533127218,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"ChiyukiRuon/KawaiChiyuki_bot","id":552910976,"reason":"archived","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"bubucharchar/bubucharchar","id":61178238,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyuze36/chiyuze36","id":892490174,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyu12/chiyu12","id":562972135,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyuhang1996/chiyuhang1996","id":841290308,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"ChiyunNoh/ChiyunNoh","id":731487267,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyu0124/chiyu0124","id":448578635,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"Chiyu25/Chiyu25","id":783271890,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyuki023/chiyuki023","id":379671570,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyue8216/chiyue8216","id":524912151,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"Chiyu618/chiyu3","id":579272978,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyuu27/chiyuu27","id":387663316,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"ChiyuDoudou/ChiyuDoudou","id":472125777,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyulee04/Chiyu-s-GIft-system","id":1014150359,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"PabloChiyu23/git_test","id":153319861,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"Chiyukii001/Chiyukii001","id":443171535,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"philip20200426/UsbHidGlass_ChiYu","id":458167449,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"Chiyu618/chiyu1","id":579240225,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"chiyukkk04n/chiyukkk04n","id":239513039,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"exclude","repo":"ChiyuCC/ChiyuCC.github.io","id":729487083,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-17T12:46:19Z","action":"catalog-scan","scanned":300,"queued":4,"excluded":44,"updated":0,"water":"2026-12-17"}
