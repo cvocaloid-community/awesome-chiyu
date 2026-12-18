@@ -56,3 +56,4 @@
 {"at":"2026-12-18T12:25:08Z","action":"exclude","repo":"jinliqiuzhi/2027-HR-Campus","id":1501965996,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-18T12:25:08Z","action":"exclude","repo":"fldlqu/sloper","id":1501978265,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-18T12:25:08Z","action":"catalog-scan","scanned":130,"queued":0,"excluded":2,"updated":0,"water":"2026-12-18"}
+{"at":"2026-12-18T13:49:28Z","action":"radar-scan","scanned":17,"queued":0,"excluded":0,"skipped":17,"watermark":"2026-12-18"}
