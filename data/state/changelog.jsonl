@@ -53,3 +53,6 @@
 {"at":"2026-12-18T00:32:22Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-18"}
 {"at":"2026-12-18T04:54:29Z","action":"catalog-scan","scanned":186,"queued":0,"excluded":0,"updated":0,"water":"2026-12-18"}
 {"at":"2026-12-18T06:32:46Z","action":"radar-scan","scanned":7,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-18"}
+{"at":"2026-12-18T12:25:08Z","action":"exclude","repo":"jinliqiuzhi/2027-HR-Campus","id":1501965996,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-18T12:25:08Z","action":"exclude","repo":"fldlqu/sloper","id":1501978265,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-18T12:25:08Z","action":"catalog-scan","scanned":130,"queued":0,"excluded":2,"updated":0,"water":"2026-12-18"}
