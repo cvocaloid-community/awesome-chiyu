@@ -50,3 +50,4 @@
 {"at":"2026-12-17T21:12:10Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-17"}
 {"at":"2026-12-17T21:56:43Z","action":"exclude","repo":"cvocaloid-community/awesome-cvocaloid","id":1499973160,"reason":"aggregator: README indexes many unrelated repositories","actor":"automation"}
 {"at":"2026-12-17T21:56:47Z","action":"catalog-scan","scanned":169,"queued":0,"excluded":1,"updated":0,"water":"2026-12-17"}
+{"at":"2026-12-18T00:32:22Z","action":"radar-scan","scanned":39,"queued":0,"excluded":0,"skipped":38,"watermark":"2026-12-18"}
