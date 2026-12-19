@@ -152,6 +152,33 @@
       "first_seen": "2026-12-17",
       "last_seen": "2026-12-17",
       "issue": null
+    },
+    {
+      "id": 1328333436,
+      "full_name": "moa4u/moa",
+      "desc": "MohoBot - a stable, long-running, plugin-extensible Discord AI runtime (MVP).",
+      "stars": 2,
+      "language": "TypeScript",
+      "pushed_at": "2026-12-19T11:39:59Z",
+      "archived": false,
+      "fork": false,
+      "score": 31,
+      "signals": [
+        "core",
+        "readme:strong"
+      ],
+      "category_suggestion": "data-tools",
+      "sources": [
+        "catalog"
+      ],
+      "evidence": [
+        "github-search",
+        "core",
+        "readme:strong"
+      ],
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "issue": null
     }
   ]
 }
