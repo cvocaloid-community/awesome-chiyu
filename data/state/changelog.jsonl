@@ -96,3 +96,5 @@
 {"at":"2026-12-23T01:21:56Z","action":"radar-scan","scanned":7,"queued":0,"excluded":0,"skipped":7,"watermark":"2026-12-23"}
 {"at":"2026-12-23T02:11:37Z","action":"exclude","repo":"Destiny3OvO/AoQiGame","id":1507347326,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-23T02:11:37Z","action":"catalog-scan","scanned":197,"queued":0,"excluded":1,"updated":0,"water":"2026-12-23"}
+{"at":"2026-12-23T02:18:28Z","action":"exclude","repo":"Sesame-k0/YkhmMBus_Schedule","id":1507998752,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-23T02:18:40Z","action":"catalog-scan","scanned":54,"queued":0,"excluded":1,"updated":0,"water":"2026-12-23"}
