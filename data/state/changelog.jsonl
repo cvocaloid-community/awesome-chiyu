@@ -132,3 +132,4 @@
 {"at":"2026-12-26T12:46:30Z","action":"exclude","repo":"hugoz627/mistport-wardens","id":1512473738,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-26T12:46:50Z","action":"exclude","repo":"levi2cho/table-awaits","id":1512518619,"reason":"empty repository","actor":"automation"}
 {"at":"2026-12-26T12:46:50Z","action":"catalog-scan","scanned":201,"queued":0,"excluded":3,"updated":0,"water":"2026-12-26"}
+{"at":"2026-12-26T16:20:20Z","action":"radar-scan","scanned":34,"queued":0,"excluded":0,"skipped":32,"watermark":"2026-12-26"}
