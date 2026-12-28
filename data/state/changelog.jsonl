@@ -144,3 +144,5 @@
 {"at":"2026-12-27T22:02:11Z","action":"exclude","repo":"fevziegeyurtsevenler/judge-check","id":1321932282,"reason":"archived","actor":"automation"}
 {"at":"2026-12-27T22:02:11Z","action":"catalog-scan","scanned":219,"queued":0,"excluded":1,"updated":0,"water":"2026-12-27"}
 {"at":"2026-12-27T23:48:45Z","action":"radar-scan","scanned":37,"queued":0,"excluded":0,"skipped":37,"watermark":"2026-12-27"}
+{"at":"2026-12-28T05:48:29Z","action":"exclude","repo":"Spirittocrack/ogxjfn","id":1514663963,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-28T05:48:29Z","action":"catalog-scan","scanned":222,"queued":0,"excluded":1,"updated":0,"water":"2026-12-28"}
