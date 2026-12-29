@@ -154,3 +154,6 @@
 {"at":"2026-12-29T01:50:45Z","action":"radar-scan","scanned":29,"queued":0,"excluded":0,"skipped":27,"watermark":"2026-12-29"}
 {"at":"2026-12-29T02:22:30Z","action":"catalog-scan","scanned":78,"queued":0,"excluded":0,"updated":0,"water":"2026-12-29"}
 {"at":"2026-12-29T09:29:16Z","action":"radar-scan","scanned":21,"queued":0,"excluded":0,"skipped":20,"watermark":"2026-12-29"}
+{"at":"2026-12-29T14:50:43Z","action":"exclude","repo":"caihaoyu658-rgb/bio_siege","id":1516695132,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T14:50:43Z","action":"exclude","repo":"jerry-lllman/chiyun","id":1508154377,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-29T14:50:43Z","action":"catalog-scan","scanned":217,"queued":0,"excluded":2,"updated":0,"water":"2026-12-29"}
