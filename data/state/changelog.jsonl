@@ -169,3 +169,5 @@
 {"at":"2026-12-31T02:38:28Z","action":"radar-scan","scanned":33,"queued":0,"excluded":0,"skipped":33,"watermark":"2026-12-31"}
 {"at":"2026-12-31T05:53:50Z","action":"catalog-scan","scanned":224,"queued":0,"excluded":0,"updated":0,"water":"2026-12-31"}
 {"at":"2026-12-31T10:47:03Z","action":"radar-scan","scanned":19,"queued":0,"excluded":0,"skipped":19,"watermark":"2026-12-31"}
+{"at":"2026-12-31T14:13:20Z","action":"exclude","repo":"ward013/rosso-volo","id":1519513430,"reason":"empty repository","actor":"automation"}
+{"at":"2026-12-31T14:13:33Z","action":"catalog-scan","scanned":216,"queued":0,"excluded":1,"updated":0,"water":"2026-12-31"}
